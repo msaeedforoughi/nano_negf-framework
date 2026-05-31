@@ -15,6 +15,11 @@ dependencies = [
     "matplotlib"
 ]
 
+[project.urls]
+Homepage = "https://github.com/yourusername/nano_negf"
+"Bug Tracker" = "https://github.com/yourusername/nano_negf/issues"
+
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["nano_negf*"]
