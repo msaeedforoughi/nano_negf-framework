@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano_negf"
+version = "0.1.0"
+description = "1D NEGF-Poisson nanowire solver package"
+authors = [
+    {name = "Mohammad Saeed Foroughi", email = "mosaeedff@gmail.com"},
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nano_negf*"]
