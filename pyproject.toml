@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nano_negf"
-version = "0.1.0"
+version = "0.1.1"
 description = "1D NEGF-Poisson nanowire solver package"
 readme = "README.md"
 authors = [
