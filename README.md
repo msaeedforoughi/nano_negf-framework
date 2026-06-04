@@ -113,7 +113,23 @@ sim.run(max_iter=800, mix=0.1, tol=1e-4)
 sim.plot_results()
 
 ```
-  
+
+
+## Expected Output
+
+this package will generate two types of output:
+1. **Terminal Output:** Current in each iteration.
+2. **Graphical Output:** Energy Band Diagram and Carrier Density
+
+
+![Energy Band Diagram and Carrier Density](output.png)  
+
+
+## Project URLs
+
+1. Homepage = "https://github.com/yourusername/nano_negf"
+2. Bug Tracker = "https://github.com/yourusername/nano_negf/issues"
+
 
 ## License
 
