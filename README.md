@@ -122,13 +122,13 @@ this package will generate two types of output:
 2. **Graphical Output:** Energy Band Diagram and Carrier Density
 
 
-![Energy Band Diagram and Carrier Density](output.png)  
+![Energy Band Diagram and Carrier Density](https://github.com/msaeedforoughi/nano_negf-framework/blob/main/output.png)  
 
 
 ## Project URLs
 
-1. Homepage = "https://github.com/yourusername/nano_negf"
-2. Bug Tracker = "https://github.com/yourusername/nano_negf/issues"
+1. Homepage = "https://github.com/msaeedforoughi/nano_negf-framework"
+2. Bug Tracker = "https://github.com/msaeedforoughi/nano_negf-framework/issues"
 
 
 ## License
